@@ -1,0 +1,153 @@
+{
+  "address_normalization_config": null,
+  "ai_assist_id": null,
+  "allowed_days": null,
+  "analyze_fields": null,
+  "analyze_llm_provider": "openai",
+  "analyze_model": "gpt-5.4",
+  "analyze_reasoning_effort": null,
+  "auto_retry_minutes": null,
+  "booking_installed_app_id": null,
+  "business_name": null,
+  "callback_prompt": null,
+  "config": {},
+  "description": "Card dropoff agent",
+  "earliest_time": null,
+  "enable_auto_retry": false,
+  "enable_booking_tool": false,
+  "enable_callback": false,
+  "enable_system_status": false,
+  "engine_type": "single_prompt",
+  "evaluation_policy_config": {
+    "enabled": false,
+    "metrics": [],
+    "minPassScore": 4
+  },
+  "extra_config": {
+    "endpointing": {
+      "min_delay": 0.25
+    },
+    "krisp_enable": true,
+    "krisp_options": {
+      "noise_suppression_level": 100
+    },
+    "log_full_llm_prompts": false,
+    "min_endpointing_delay": 0.25,
+    "noise_cancellation": {
+      "enabled": false,
+      "type": "rnnoise"
+    },
+    "noise_cancellation_type": "none",
+    "preemptive_generation": false,
+    "reliability": {
+      "failure_messages": {
+        "default": "Sorry, we're having a technical problem right now. I'll end the call — please try again shortly."
+      },
+      "preflight": {
+        "checks": {
+          "llm": true,
+          "stt": true,
+          "tts": true
+        },
+        "enabled": true,
+        "timeout_ms": 3000
+      },
+      "stt_watchdog": {
+        "consecutive_empty_threshold": 3,
+        "enabled": true,
+        "min_seconds_without_transcript": 10
+      }
+    },
+    "vad_options": {
+      "activation_threshold": 0.35,
+      "min_silence_duration": 0.3,
+      "min_speech_duration": 0.05,
+      "prefix_padding_duration": 0.3,
+      "sample_rate": 16000,
+      "vad_force_cpu": true
+    },
+    "vad_ui_settings": {
+      "response_speed": 0.5,
+      "speech_sensitivity": 0.5
+    }
+  },
+  "guardrail_id": null,
+  "guardrail_input_message": null,
+  "guardrail_output_message": null,
+  "human_followup_alert_config": null,
+  "human_followup_prompt": null,
+  "hybrid_provider_config": null,
+  "kb_shell_budget_tier": "fast",
+  "kb_shell_custom_prompt": null,
+  "kb_shell_model": null,
+  "kb_shell_outline_depth": 2,
+  "kb_shell_output_mode": "answer",
+  "kb_shell_rerank_candidates": null,
+  "kb_shell_rerank_model": null,
+  "kb_shell_rerank_provider": null,
+  "kb_shell_search_hits": null,
+  "knowledge_mode": "semantic",
+  "latest_time": null,
+  "license_plate_normalization_config": null,
+  "livekit_agent_name": "revve-voice-agent",
+  "llm_additional_options": {},
+  "llm_max_tokens": 500,
+  "llm_model": "gpt-5.1",
+  "llm_provider": "openai",
+  "llm_temperature": 0,
+  "name": "Card dropoff agent",
+  "notify_additional_config": null,
+  "notify_installed_app_id": null,
+  "number_pool_id": null,
+  "outbound_phone_number": null,
+  "phone_verification_config": null,
+  "provider": "revve",
+  "rag_config": {
+    "mechanism": "end_turn"
+  },
+  "rag_enabled": false,
+  "retell_agent_id": null,
+  "revve_ai_speaks_first": true,
+  "revve_ai_speaks_first_allow_interruption": true,
+  "revve_ambient_sound": "none",
+  "revve_backchannel_frequency": 0.8,
+  "revve_begin_message_delay_ms": 500,
+  "revve_enable_backchannel": false,
+  "revve_enable_transcription_formatting": true,
+  "revve_end_call_after_silence_ms": 60000,
+  "revve_end_of_utterance": "vad",
+  "revve_follow_up_if_silence": true,
+  "revve_initial_greeting": null,
+  "revve_interruption_sensitivity": 0.6,
+  "revve_max_call_duration_ms": 300000,
+  "revve_max_silence_follow_up_attempts": 2,
+  "revve_opt_out_sensitive_data_storage": false,
+  "revve_responsiveness": 1,
+  "revve_silence_timeout_seconds": 15,
+  "revve_voicemail_detection_timeout_ms": 10000,
+  "revve_voicemail_enable_detection": true,
+  "revve_voicemail_message": "Hello, this is a message from Customer Support.",
+  "revve_webhook_url": null,
+  "scorecard_ids": [],
+  "stt_additional_options": {},
+  "stt_language": "vn",
+  "stt_model": "revve",
+  "stt_provider": "revve",
+  "summary_prompt": null,
+  "timezone": "America/Chicago",
+  "transfer_config": null,
+  "tts_additional_options": {
+    "line_break_pause_ms": 0,
+    "sentence_pause_ms": 0
+  },
+  "tts_language": "vi",
+  "tts_model": "revve",
+  "tts_provider": "revve",
+  "tts_voice_name": "4",
+  "use_case": "blank",
+  "video_mode": "off",
+  "voice": "en-US-Chirp3-HD-Achernar",
+  "voice_avatar": null,
+  "voicemail_prompt": null,
+  "webhook_url": null
+}
