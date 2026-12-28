@@ -1,0 +1,46 @@
+[
+  {
+    "additional_config": null,
+    "description": "Automatically create tickets from conversations",
+    "installed_app_ids": [],
+    "is_global": false,
+    "method": "POST",
+    "name": "create_ticket",
+    "parameters": {
+      "fieldOrder": [
+        "ticket_type_id",
+        "title",
+        "description"
+      ],
+      "properties": {
+        "description": {
+          "description": "Summary the conversation",
+          "fixedValue": "",
+          "type": "string",
+          "valueType": "ai_generated"
+        },
+        "ticket_type_id": {
+          "description": "The ID of the ticket type to create",
+          "fixedValue": "b1b91695-85c1-4523-a683-8fd1dc61cd6a",
+          "type": "string",
+          "valueType": "fixed"
+        },
+        "title": {
+          "description": "Summary the conversation",
+          "fixedValue": "",
+          "type": "string",
+          "valueType": "ai_generated"
+        }
+      },
+      "required": [
+        "ticket_type_id",
+        "title"
+      ],
+      "ticket_type_id": "b1b91695-85c1-4523-a683-8fd1dc61cd6a",
+      "type": "object"
+    },
+    "source": "preset_create_ticket",
+    "type": "api_call",
+    "url": ""
+  }
+]
