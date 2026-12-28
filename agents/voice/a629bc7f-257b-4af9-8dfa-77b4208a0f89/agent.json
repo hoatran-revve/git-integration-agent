@@ -11,7 +11,7 @@
   "business_name": null,
   "callback_prompt": null,
   "config": {},
-  "description": "Card dropoff agent",
+  "description": "Card dropoff agent - member test",
   "earliest_time": null,
   "enable_auto_retry": false,
   "enable_booking_tool": false,
